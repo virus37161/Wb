@@ -12,7 +12,7 @@ Websocket:
     
 **Инструкция по запуску приложения:**     
         
-1.git clone https://github.com/virus37161/Wb.git    
+1.git clone https://github.com/untonedgar/Wb.git    
     
 2.создайте файл .env.dev в директории app    
 SECRET_KEY='секретный ключ Django'    
